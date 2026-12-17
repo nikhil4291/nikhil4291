@@ -1,7 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:14213D,100:1D4ED8&height=210&section=header&text=Nikhil%20Kumar&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%20%26%20Data%20Program%20Leader%20%C2%B7%2013%2B%20years&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Nikhil Kumar, AI and Data Program Leader"/>
-</p>
+ <img src="banner.svg" width="100%" alt="Nikhil Kumar, AI and Data Program Leader"/></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3200&pause=1400&color=60A5FA&center=true&vCenter=true&width=760&lines=I+ship+governed+AI+that+moves+business+numbers.;Cut+support+requests+78%25+with+an+AI+triage+agent.;Retired+~1%2C000+dashboards+with+the+CIO's+office.;Led+teams+of+up+to+15+across+Zscaler%2C+VMware+and+JCPenney." alt="Typing summary"/>
@@ -223,5 +222,5 @@ timeline
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,45:14213D,100:0B1220&height=110&section=footer" width="100%"/>
+    <img src="footer.svg" width="100%" alt=""/>
 </p>

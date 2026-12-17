@@ -60,16 +60,28 @@ I turn messy enterprise problems into **governed AI and data products** — scop
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 ZTableau Help — AI support agent
-**Zscaler · 2025 · self-initiated, built solo**
-<br/><sub>🏅 AI Hackathon Impact Award — top 2% of 41 submissions</sub>
+### 🎫 Agentic Triage Bot — Slack-to-Jira
+**Zscaler · built end to end**
 
-A support agent for ~4,000 Tableau users that answers the three request types making up ~70% of volume, and gives every other question a clear escalation path.
+Add a 🎫 emoji to a bug report in Slack: a Claude agent drafts a complete, de-duplicated Jira ticket and asks for missing facts. A person approves every write.
 
-`−78% requests` `8h → 24/7` `+34% adoption` `~$12K/yr freed`
+`24/24 evals incl. prompt injection` `58 tests` `~2.5¢ / run` `10 clicks → exactly 1 ticket`
 
-<sub>LLM agent · CrewAI routing · knowledge tables · escalation design</sub>
+<sub>Claude · Python · Slack Bolt · Jira API · Langfuse · Docker · AWS ECS Fargate</sub>
 </td>
+<td width="50%" valign="top">
+
+### 📝 Meeting-to-Asana Workflow
+**Zscaler · Claude skill + MCP**
+
+A custom Claude skill reads Google Meet transcripts from a dedicated Drive folder and pulls out every action item with assignee, due date and priority. A scheduled task runs daily and processes the whole day's meetings in one batch, with no one needing to start it. Tasks are created directly in Asana through the Asana MCP connector, so people who attend many meetings no longer type them up by hand.
+
+`daily batch, zero clicks` `assignee · due date · priority` `direct to Asana via MCP` `soft launch with POD leads`
+
+<sub>Claude skills · scheduled tasks · Asana MCP connector · Google Drive · Google Meet</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🗂️ Tableau Metadata Agent & BI migration
@@ -81,18 +93,30 @@ Scored 1,400 dashboards on usage and criticality, migrated ~400, and retired ~1,
 
 <sub>Snowflake · Cortex Analyst · Tableau APIs · Python · Confluence PRD</sub>
 </td>
+<td width="50%" valign="top">
+
+### 🤖 ZTableau Help — AI support agent
+**Zscaler · 2025 · self-initiated, built solo**
+<br/><sub>🏅 AI Hackathon Impact Award — top 2% of 41 submissions</sub>
+
+A support agent for ~4,000 Tableau users that answers the three request types making up ~70% of volume, and gives every other question a clear escalation path.
+
+`−78% requests` `8h → 24/7` `+34% adoption` `~$12K/yr freed`
+
+<sub>LLM agent · CrewAI routing · knowledge tables · escalation design</sub>
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎫 Agentic Triage — Slack-to-Jira agent
-**Personal portfolio project · built end to end**
+### ✉️ Messaging Copilot
+**VMware · RAG + tool use on Azure OpenAI**
 
-Add a 🎫 emoji to a bug report in Slack: a Claude agent drafts a complete, de-duplicated Jira ticket and asks for missing facts. A person approves every write.
+A RAG copilot for marketers: Python ingestion chunks approved content with metadata, approval and expiry dates, and every answer cites an approved source; questions with no approved source go to the content owner. Function calling reads CRM and campaign data and creates drafts only — a marketer approves every email, one-pager or campaign.
 
-`24/24 evals incl. prompt injection` `58 tests` `~2.5¢ / run` `10 clicks → exactly 1 ticket`
+`every answer cited` `human approves every draft` `graded evals gate every change` `expired claims blocked`
 
-<sub>Claude · Python · Slack Bolt · Jira API · Langfuse · Docker · AWS ECS Fargate</sub>
+<sub>Azure OpenAI GPT-4 · LangChain · Pinecone / pgvector · Python · function calling · usage dashboard</sub>
 </td>
 <td width="50%" valign="top">
 
@@ -148,7 +172,7 @@ Built an in-house sentiment engine benchmarked weekly against a vendor, giving t
 
 **Program leadership** — PRDs · roadmaps · Agile / Scrum (CSPO) · Jira · Confluence · risk & escalation management · executive reporting
 
-**AI & agents** — Claude · OpenAI · CrewAI · Snowflake Cortex · MCP connectors · evals & guardrails · Langfuse
+**AI & agents** — Claude · Azure OpenAI · LangChain · RAG (Pinecone / pgvector) · CrewAI · Snowflake Cortex · MCP connectors · evals & guardrails · Langfuse
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
